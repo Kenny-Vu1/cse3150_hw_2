@@ -9,4 +9,5 @@
 .venv/
 venv/
 __pycache__/
-math_program
+greeter
+*.swp

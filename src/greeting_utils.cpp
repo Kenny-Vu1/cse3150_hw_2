@@ -1,7 +1,8 @@
-#include "GreetingUtils.h"
+#include "greeting_utils.h"
 #include <string>
+#include <iostream>
 
-using std::cout, std::endl, std::string;
+using std::string;
 
 namespace GreetingUtils{
 	string create_message(const string& name){
