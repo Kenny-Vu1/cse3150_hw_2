@@ -1,0 +1,12 @@
+# executables
+*.o
+*.obj
+*.exe
+*.out
+
+.vscode/
+.venv
+.venv/
+venv/
+__pycache__/
+math_program
